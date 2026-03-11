@@ -1,0 +1,10 @@
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\entity\Shipment.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\dto\ShipmentDTO.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\service\ShipmentService.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\service\impl\ShipmentServiceImpl.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\controller\ShipmentController.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\exception\ErrorDetails.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\exception\GlobalExceptionHandler.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\repository\ShipmentRepository.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\ShipmentApplication.java
+D:\fsdc\shipment-management\src\main\java\com\example\shipment\exception\ResourceNotFoundException.java
